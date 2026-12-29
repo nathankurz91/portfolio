@@ -29,5 +29,5 @@ window.SITE_CONFIG = {
   githubUrl: "https://github.com/nathankurz91",
 
   // Domain note displayed quietly in the footer
-  domainStatus: "Hosted on GitHub Pages — custom domain ready",
+  domainStatus: "nathankurz.dev",
 };
