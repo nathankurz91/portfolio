@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nathan Kurz — Software Engineer &amp; U.S. Army Veteran</title>
+  <meta
+    name="description"
+    content="Portfolio of Nathan Kurz — Software Engineer at AT&amp;T, former C++ engineer at Breckenridge Insurance Group, U.S. Army Corps of Engineers veteran (8 years), Kennesaw State University CS graduate, bilingual, father, and Jiu-Jitsu blue belt."
+  />
+  <meta property="og:title" content="Nathan Kurz — Software Engineer &amp; U.S. Army Veteran" />
+  <meta
+    property="og:description"
+    content="7+ years in software engineering (AT&amp;T &amp; Breckenridge), 8 years U.S. Army Corps of Engineers, B.A. in Computer Science from Kennesaw State University, bilingual, father, and Jiu-Jitsu blue belt."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f7f4ee" />
+
+  <!-- Editorial serif + clean humanist sans + technical mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" id="brand-monogram" aria-hidden="true">NK</span>
+        <span class="brand-name" id="brand-name">Nathan Kurz</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#service" class="nav-link">Service</a>
+        <a href="#approach" class="nav-link">Approach</a>
+        <a href="#life" class="nav-link">Life &amp; Craft</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark reading mode"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon-light" aria-hidden="true">☾</span>
+          <span class="theme-icon-dark" aria-hidden="true">☀</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-tagline">
+            Software Engineer &middot; U.S. Army Veteran &middot; Father
+          </p>
+          <h1 class="hero-title">
+            Building dependable software, leading delivery, and training for the long game.
+          </h1>
+          <p class="hero-lead">
+            I’m Nathan Kurz—a bilingual software engineer, U.S. Army Corps of Engineers
+            veteran, and Kennesaw State University Computer Science graduate. My engineering
+            path spans C++ systems at Breckenridge Insurance Group and six years at
+            AT&amp;T—from point of sale and customer-facing digital sales to test automation,
+            project delivery, and AI-assisted software development.
+          </p>
+          <p class="hero-sub">
+            Eight years in uniform, fatherhood, and earning a Brazilian Jiu-Jitsu blue belt
+            taught me the same lesson: stay calm under pressure, serve the team, and show up
+            consistently.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#experience" class="btn btn-primary" id="hero-cta-experience">
+              Explore experience
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="hero-cta-contact">
+              Get in touch
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <div class="media-frame">
+            <img
+              src="assets/hero-still-life.jpg"
+              alt="Folded royal blue Brazilian Jiu-Jitsu belt with black rank bar beside a cream hardcover notebook and black pen on warm linen"
+              width="960"
+              height="1200"
+              fetchpriority="high"
+            />
+          </div>
+          <figcaption class="media-caption">
+            <span class="belt-swatch" aria-hidden="true"></span>
+            Discipline from service and the mat, clarity in the notebook, reliability in production.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Editorial Ledger / At a Glance -->
+    <section class="ledger" aria-label="Career and personal highlights">
+      <div class="container">
+        <dl class="ledger-grid">
+          <div class="ledger-item">
+            <dt>Engineering</dt>
+            <dd>7+ Years</dd>
+            <span class="ledger-note">AT&amp;T &amp; Breckenridge</span>
+          </div>
+          <div class="ledger-item">
+            <dt>Army Service</dt>
+            <dd>8 Years</dd>
+            <span class="ledger-note">Corps of Engineers</span>
+          </div>
+          <div class="ledger-item">
+            <dt>AT&amp;T</dt>
+            <dd>6 Years</dd>
+            <span class="ledger-note">POS, Digital Sales &amp; AI</span>
+          </div>
+          <div class="ledger-item">
+            <dt>Education</dt>
+            <dd>B.A. in CS</dd>
+            <span class="ledger-note">Kennesaw State Univ.</span>
+          </div>
+          <div class="ledger-item">
+            <dt>Languages</dt>
+            <dd>Bilingual</dd>
+            <span class="ledger-note" id="ledger-languages">English &amp; Spanish</span>
+          </div>
+          <div class="ledger-item">
+            <dt>Jiu-Jitsu</dt>
+            <dd>Blue Belt</dd>
+            <span class="ledger-note">Brazilian Jiu-Jitsu</span>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Experience &amp; Education</p>
+          <h2 class="section-title">A career built from fundamentals to modern delivery</h2>
+          <p class="section-intro">
+            Starting with C++ foundations and growing across enterprise retail and digital
+            platforms taught me how software actually reaches users—and what it takes to keep
+            delivery steady.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- AT&T -->
+          <article class="timeline-entry reveal" id="exp-att">
+            <div class="timeline-meta">
+              <span class="meta-duration">6 Years &middot; Current</span>
+              <span class="meta-dates" id="att-dates"></span>
+              <span class="meta-company">AT&amp;T</span>
+            </div>
+
+            <div class="timeline-body">
+              <h3 class="role-title">Software Engineer</h3>
+              <p class="role-summary">
+                Six years contributing across the full customer and retail lifecycle—moving
+                from foundational point-of-sale applications into high-visibility digital
+                sales platforms, and now focusing on test automation, project delivery, and
+                AI-accelerated software development.
+              </p>
+
+              <!-- Interactive focus area switcher -->
+              <div class="scope-tabs" role="tablist" aria-label="AT&T focus areas">
+                <button
+                  type="button"
+                  class="scope-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="panel-current"
+                  id="tab-current"
+                  data-panel="panel-current"
+                >
+                  Current: Automation &amp; AI
+                </button>
+                <button
+                  type="button"
+                  class="scope-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="panel-digital"
+                  id="tab-digital"
+                  data-panel="panel-digital"
+                >
+                  Digital Sales Platform
+                </button>
+                <button
+                  type="button"
+                  class="scope-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="panel-pos"
+                  id="tab-pos"
+                  data-panel="panel-pos"
+                >
+                  Point of Sale (POS)
+                </button>
+              </div>
+
+              <div class="scope-panels">
+                <div
+                  class="scope-panel is-active"
+                  role="tabpanel"
+                  id="panel-current"
+                  aria-labelledby="tab-current"
+                >
+                  <p class="panel-heading">Test Automation, Project Delivery &amp; AI Workflows</p>
+                  <ul class="clean-list">
+                    <li>Own test automation initiatives designed to catch regressions early and keep releases predictable.</li>
+                    <li>Coordinate cross-functional project delivery, balancing technical scope, quality gates, and timelines.</li>
+                    <li>Integrate AI tooling directly into how software is built, tested, reviewed, and delivered.</li>
+                  </ul>
+                </div>
+
+                <div
+                  class="scope-panel"
+                  role="tabpanel"
+                  id="panel-digital"
+                  aria-labelledby="tab-digital"
+                  hidden
+                >
+                  <p class="panel-heading">Customer-Facing Digital Sales Platform</p>
+                  <ul class="clean-list">
+                    <li>Worked on customer-facing digital experiences supporting online shopping and purchasing journeys.</li>
+                    <li>Focused on reliability, maintainability, and smooth user flows across complex enterprise integrations.</li>
+                    <li>Partnered with product and QA teams to translate requirements into production software.</li>
+                  </ul>
+                </div>
+
+                <div
+                  class="scope-panel"
+                  role="tabpanel"
+                  id="panel-pos"
+                  aria-labelledby="tab-pos"
+                  hidden
+                >
+                  <p class="panel-heading">Point of Sale (POS) Systems</p>
+                  <ul class="clean-list">
+                    <li>Developed and supported point-of-sale software powering retail workflows and customer transactions.</li>
+                    <li>Built practical instincts for edge cases, operational resilience, and fast issue resolution.</li>
+                    <li>Collaborated across engineering and support functions to keep critical retail flows running cleanly.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="tag-row" aria-label="Key focus areas at AT&T">
+                <span>Test Automation</span>
+                <span>Project Delivery</span>
+                <span>AI-Assisted Engineering</span>
+                <span>Digital Sales</span>
+                <span>Point of Sale</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Breckenridge -->
+          <article class="timeline-entry reveal" id="exp-breckenridge">
+            <div class="timeline-meta">
+              <span class="meta-duration">1 Year</span>
+              <span class="meta-dates" id="breckenridge-dates"></span>
+              <span class="meta-company">Breckenridge Insurance Group</span>
+            </div>
+
+            <div class="timeline-body">
+              <h3 class="role-title">C++ Software Engineer</h3>
+              <p class="role-summary">
+                Launched my professional engineering career writing C++ software for the
+                insurance domain. That year sharpened my fundamentals in strongly typed
+                systems, careful debugging, performance awareness, and disciplined engineering
+                habits inside a real business environment.
+              </p>
+              <div class="tag-row" aria-label="Key focus areas at Breckenridge">
+                <span>C++</span>
+                <span>Software Fundamentals</span>
+                <span>Insurance Systems</span>
+                <span>Debugging</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Education -->
+          <article class="timeline-entry timeline-entry-edu reveal" id="edu-cs">
+            <div class="timeline-meta">
+              <span class="meta-duration">Education</span>
+              <span class="meta-dates" id="edu-year"></span>
+              <span class="meta-company" id="edu-school">Kennesaw State University</span>
+            </div>
+
+            <div class="timeline-body">
+              <h3 class="role-title" id="edu-degree">B.A. in Computer Science</h3>
+              <p class="role-summary">
+                Grounded my career in computer science principles—data structures, algorithms,
+                software design, and structured problem solving—while developing the
+                communication breadth that comes with a Bachelor of Arts curriculum.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Military Service -->
+    <section class="section service-section" id="service">
+      <div class="container">
+        <div class="service-card reveal">
+          <div class="service-main">
+            <p class="eyebrow">Military Service &middot; U.S. Army Veteran</p>
+            <h2 class="section-title">Eight years in the U.S. Army Corps of Engineers</h2>
+            <p class="service-dates" id="army-dates"></p>
+            <p class="service-summary">
+              I served eight years in the U.S. Army Corps of Engineers—working in demanding
+              environments and across cultures and time zones. That experience built the
+              foundation for how I approach engineering and project delivery today: plan
+              carefully, adapt fast when conditions change, take ownership of the outcome,
+              and always look out for the team beside you.
+            </p>
+          </div>
+
+          <div class="service-postings" aria-label="Duty stations and deployment">
+            <div class="posting-item">
+              <span class="posting-label">Stationed</span>
+              <strong class="posting-place">Germany</strong>
+              <span class="posting-note">European assignment</span>
+            </div>
+            <div class="posting-item">
+              <span class="posting-label">Stationed</span>
+              <strong class="posting-place">Washington State</strong>
+              <span class="posting-note">Pacific Northwest assignment</span>
+            </div>
+            <div class="posting-item posting-item-deploy">
+              <span class="posting-label">Deployment</span>
+              <strong class="posting-place">Turkey</strong>
+              <span class="posting-note">Overseas deployment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Approach -->
+    <section class="section section-alt" id="approach">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">How I Work</p>
+          <h2 class="section-title">Practical engineering, built to ship</h2>
+          <p class="section-intro">
+            Great software isn’t just clever code—it’s knowing what to build, verifying that
+            it works, and getting it into people’s hands without unnecessary friction.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar reveal">
+            <span class="pillar-index">01</span>
+            <h3>AI-Augmented Delivery</h3>
+            <p>
+              I use AI daily as a force multiplier—accelerating prototyping, tightening test
+              coverage, streamlining repetitive work, and keeping human engineering judgment
+              firmly in the loop.
+            </p>
+          </article>
+
+          <article class="pillar reveal">
+            <span class="pillar-index">02</span>
+            <h3>Quality &amp; Test Automation</h3>
+            <p>
+              Confidence comes from repeatable verification. Building clear, maintainable
+              automated tests lets teams move faster while protecting the customer experience
+              from quiet regressions.
+            </p>
+          </article>
+
+          <article class="pillar reveal">
+            <span class="pillar-index">03</span>
+            <h3>Full-Lifecycle Ownership</h3>
+            <p>
+              Having worked from C++ internals to POS terminals and customer-facing sales
+              platforms, I care as much about delivery coordination and clarity as I do about
+              the code itself.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond the Keyboard -->
+    <section class="section" id="life">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Life &amp; Craft</p>
+          <h2 class="section-title">Who I am beyond the code editor</h2>
+          <p class="section-intro">
+            Software is what I build, not the whole story. The things that matter most to me
+            outside of work directly shape how I show up inside a team.
+          </p>
+        </div>
+
+        <!-- Feature highlight: Jiu-Jitsu Blue Belt -->
+        <div class="bjj-feature reveal">
+          <div class="bjj-media">
+            <img
+              src="assets/bjj-detail.jpg"
+              alt="Macro photograph of woven royal cobalt blue Brazilian Jiu-Jitsu fabric with a stitched matte black rank bar seam"
+              width="1200"
+              height="675"
+              loading="lazy"
+            />
+          </div>
+          <div class="bjj-content">
+            <div class="belt-bar" aria-hidden="true">
+              <span class="belt-blue"></span>
+              <span class="belt-black"></span>
+              <span class="belt-blue belt-blue-tip"></span>
+            </div>
+            <p class="eyebrow">Brazilian Jiu-Jitsu &middot; Blue Belt</p>
+            <h3>Comfortable solving hard problems under pressure</h3>
+            <p>
+              Earning a blue belt in Brazilian Jiu-Jitsu isn’t about being the strongest
+              person in the room—it’s about showing up week after week, tapping early,
+              studying what went wrong, and gradually turning chaos into leverage. It mirrors
+              software engineering more closely than almost anything else I do.
+            </p>
+          </div>
+        </div>
+
+        <!-- Two calm columns: Father & Bilingual -->
+        <div class="personal-grid">
+          <article class="personal-card reveal">
+            <p class="personal-kicker">Family</p>
+            <h3>Father</h3>
+            <p>
+              Fatherhood brings patience, perspective, and real clarity about what’s worth
+              spending energy on. It reminds me to stay calm when things get loud, listen
+              before reacting, and build work I’m proud to balance with being present at home.
+            </p>
+          </article>
+
+          <article class="personal-card reveal">
+            <p class="personal-kicker">Communication</p>
+            <h3>Bilingual</h3>
+            <p id="bilingual-copy">
+              Navigating life and work across two languages sharpens empathy and clarity.
+              Whether collaborating with teammates or thinking through customer-facing
+              products, being bilingual helps me bridge contexts instead of assuming everyone
+              sees a problem the same way.
+            </p>
+            <p class="personal-detail" id="bilingual-badge">
+              English &amp; Spanish
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner reveal">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Always open to thoughtful conversations</h2>
+          <p class="section-intro">
+            Whether you’re hiring for engineering or delivery roles, exploring AI-assisted
+            development workflows, or just want to connect over Jiu-Jitsu and building things
+            that last—feel free to reach out on LinkedIn.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <div class="contact-cta-row">
+            <a
+              href="https://www.linkedin.com/in/nathankurz91"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              id="link-linkedin"
+            >
+              Connect on LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="social-links" id="social-links">
+            <a
+              href="https://github.com/nathankurz91"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              id="link-github"
+            >
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="social-link social-btn" id="print-resume-btn">
+              Print / Save PDF
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        &copy; <span id="footer-year"></span>
+        <span id="footer-name">Nathan Kurz</span>.
+        <span id="footer-location"></span>
+      </p>
+      <p class="footer-meta" id="footer-domain-status">
+        Hosted on GitHub Pages &mdash; custom domain ready
+      </p>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
